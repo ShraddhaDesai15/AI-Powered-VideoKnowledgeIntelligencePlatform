@@ -1,0 +1,668 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI-Powered Video Knowledge Intelligence Platform</title>
+<meta name="description" content="AI-Powered Video Knowledge Intelligence Platform for understanding YouTube videos and educational playlists." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{color-scheme:dark;--bg:#0a0d14;--surface:#111722;--surface2:#172131;--surface3:#1d2a3d;--line:#273448;--line2:#35465f;--text:#eef3fb;--muted:#a4b1c4;--faint:#718099;--accent:#8b7cff;--accent2:#45d3c2;--accent-soft:#8b7cff20;--success:#50d6a0;--warning:#f4bf69;--danger:#ff8c92;--radius:18px;--shadow:0 24px 70px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#1b2140 0,transparent 38%),radial-gradient(ellipse at 90% 8%,#12383a 0,transparent 30%),var(--bg);color:var(--text);font:15px/1.65 "DM Sans",Inter,"Segoe UI",sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}.app-header{position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff12;background:#0a0d14dd;backdrop-filter:blur(18px)}.topbar{max-width:1240px;margin:auto;padding:13px 25px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.03em}.brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),#51c9c1);color:#071019;font-size:19px;box-shadow:0 8px 24px #8b7cff33}.brand-text{display:block;max-width:540px;font-size:clamp(11px,1.25vw,15px);line-height:1.3;font-weight:800}.top-actions{display:flex;align-items:center;gap:10px}.route-label{font-size:12px;color:var(--faint)}.nav-btn,.btn{border:1px solid var(--line2);border-radius:11px;padding:10px 15px;background:var(--surface2);color:var(--text);font-weight:700;transition:.18s ease}.nav-btn:hover,.btn:hover{border-color:var(--accent);transform:translateY(-1px)}.btn-primary{border:0;background:linear-gradient(110deg,var(--accent),#6b9cff);color:white;box-shadow:0 8px 24px #8b7cff28}.btn-primary:hover{filter:brightness(1.1)}.btn-secondary{background:var(--surface2)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.page{display:none}.page.active{display:block}.container{max-width:1240px;margin:0 auto;padding:38px 25px 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b8b1ff;font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent2);box-shadow:0 0 14px var(--accent2)}h1,h2,h3,h4,p{margin-top:0}h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif}h1{font-size:clamp(36px,6vw,66px);line-height:1.08;letter-spacing:-.055em;margin:17px 0 17px;max-width:850px}h1 .gradient{background:linear-gradient(100deg,#b6aaff,#67dfd0);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:820px}.home-hero{padding:35px 0 15px}.hero-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,.7fr);gap:34px;align-items:center}.hero-note{border:1px solid #8b7cff55;background:linear-gradient(140deg,#8b7cff1d,#45d3c20d);border-radius:22px;padding:23px;box-shadow:var(--shadow)}.hero-note .note-icon{font-size:27px}.hero-note h3{font-size:17px;margin:12px 0 7px}.hero-note p{color:var(--muted);font-size:13px;margin:0}.stat-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.stat{background:#ffffff08;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--muted);font-size:12px}.stat b{color:var(--text);font-size:15px;margin-right:5px}.section-head{margin:40px 0 17px}.section-head h2{font-size:24px;letter-spacing:-.035em;margin-bottom:5px}.section-head p{color:var(--muted);margin:0;max-width:750px}.module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.module-card{position:relative;overflow:hidden;min-height:280px;text-align:left;border:1px solid var(--line);border-radius:22px;padding:24px;background:linear-gradient(145deg,#151e2d,#101722 70%);color:var(--text);display:flex;flex-direction:column;align-items:flex-start;box-shadow:var(--shadow);transition:.22s ease}.module-card:hover{transform:translateY(-4px);border-color:#8b7cffaa;background:linear-gradient(145deg,#1d2440,#121c2a 70%)}.module-card:focus-visible,.nav-btn:focus-visible,.btn:focus-visible{outline:3px solid #8b7cff88;outline-offset:3px}.module-card:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-75px;top:-92px;background:var(--glow);filter:blur(1px);opacity:.16}.module-card.video{--glow:#8b7cff}.module-card.playlist{--glow:#45d3c2}.module-top{display:flex;justify-content:space-between;align-items:center;width:100%;position:relative;z-index:1}.module-icon{width:55px;height:55px;border-radius:17px;display:grid;place-items:center;font-size:26px;background:var(--accent-soft);border:1px solid #8b7cff55}.playlist .module-icon{background:#45d3c21a;border-color:#45d3c255}.module-tag{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#b9b1ff;border:1px solid #8b7cff55;border-radius:999px;padding:5px 9px}.playlist .module-tag{color:#72e2d4;border-color:#45d3c255}.module-card h3{position:relative;z-index:1;font-size:23px;letter-spacing:-.035em;margin:23px 0 8px}.module-card p{position:relative;z-index:1;color:var(--muted);font-size:14px;max-width:480px;margin:0 0 20px}.module-points{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}.module-points span{font-size:11px;color:#c0cada;border:1px solid var(--line);background:#ffffff06;border-radius:999px;padding:5px 9px}.module-action{position:relative;z-index:1;margin-top:auto;color:#c4bcff;font-weight:800;font-size:13px}.playlist .module-action{color:#73dfd2}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.benefit{border:1px solid var(--line);background:#111722bd;border-radius:15px;padding:17px}.benefit .icon{font-size:20px}.benefit h3{font-size:14px;margin:10px 0 4px}.benefit p{font-size:12px;color:var(--muted);margin:0}.home-footer-note{margin-top:25px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#ffffff05;color:var(--muted);font-size:13px}.workspace-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:22px}.workspace-head h1{font-size:clamp(28px,4vw,40px);margin:8px 0}.workspace-head p{color:var(--muted);margin:0;max-width:760px}.workspace-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:#b9b1ff}.box{background:linear-gradient(145deg,#141d2a,#111722);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:16px;box-shadow:0 10px 35px #0002}.box h3{font-size:16px;margin:0 0 10px}.section-title{font-size:21px;letter-spacing:-.03em;margin:0 0 5px}.section-desc{color:var(--muted);font-size:13px;margin:0 0 17px}.columns{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:20px;align-items:start}.search{display:flex;gap:9px;padding:6px 6px 6px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px}.search:focus-within,.field:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}.search input{flex:1;min-width:0;background:transparent;border:0;color:var(--text);padding:10px 0}.search input:focus{outline:none}.search input::placeholder,.field::placeholder{color:var(--faint)}.field{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;padding:11px 12px;min-width:0}.field-row{display:flex;gap:9px;align-items:center}.field-row>*{min-width:0}.field-label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin:10px 0 6px}.label{font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);margin:20px 0 9px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.chip{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 11px;font-size:11px}.chip:hover{border-color:var(--accent);color:var(--text)}.empty{background:var(--surface);border:1px dashed var(--line2);border-radius:11px;padding:20px;text-align:center;color:var(--faint);font-size:13px}.result{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:12px 13px;margin-bottom:8px;color:var(--text)}.result:hover,.result.active{border-color:var(--accent);background:var(--surface2)}.result .number{grid-row:1;display:grid;place-items:center;background:var(--accent-soft);color:#c0b8ff;border-radius:7px;font-size:11px;font-weight:800;width:27px;height:27px}.result .title{font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.result .at{background:#7567ed;color:white;border-radius:6px;padding:3px 9px;font-size:11px}.result .preview{grid-column:2/4;color:var(--faint);font-size:12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.player{position:sticky;top:84px;background:#05070a;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.player-frame{aspect-ratio:16/9;background:#000}.player-frame iframe{height:100%;width:100%;border:0;display:block}.player-placeholder{height:100%;display:grid;place-content:center;text-align:center;color:var(--faint);padding:20px;font-size:13px}.now{padding:11px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.answer{white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--success);border-radius:11px;padding:15px;margin-top:11px;line-height:1.75;color:var(--text);font-size:13px}.answer.warn{border-left-color:var(--warning)}.status{font-size:12px;color:var(--muted);margin-top:9px;min-height:19px}.status.error{color:var(--danger)}.status.success{color:var(--success)}.content-block{white-space:pre-wrap;color:#c0cada;font-size:13px;line-height:1.8;overflow-wrap:anywhere}.subheading{font-size:13px;font-weight:800;color:var(--text);margin:19px 0 7px}.pill{display:inline-block;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 9px;font-size:10px;color:var(--muted);margin:0 5px 7px 0}.two-small{display:grid;grid-template-columns:1fr 1fr;gap:14px}.notice{border:1px solid #f4bf6944;background:#f4bf6910;color:var(--warning);padding:10px 13px;border-radius:9px;font-size:12px;margin:12px 0}.quiz-question{border:1px solid var(--line);border-radius:11px;padding:15px;margin:12px 0;background:var(--surface)}.quiz-question h4{font-size:13px;margin:0 0 10px}.option{display:flex;gap:9px;align-items:flex-start;padding:7px 5px;color:var(--muted);font-size:12px}.option input{margin-top:4px;accent-color:var(--accent)}.sources{margin-top:13px}.source-link{display:block;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:9px;margin:8px 0;color:var(--text);text-decoration:none;font-size:12px}.source-link:hover{border-color:var(--accent)}.source-link small{display:block;color:var(--faint);margin-top:3px;overflow-wrap:anywhere}.score{font-size:31px;font-weight:800;color:#b6aaff;font-family:Manrope}.two-column-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.video-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:16px;align-items:start}.video-player{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#000}.video-player iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.mini-note{font-size:11px;color:var(--faint);margin-top:8px}.divider{border:0;border-top:1px solid var(--line);margin:18px 0}footer{border-top:1px solid #ffffff10;padding:23px 20px 30px;text-align:center;color:var(--faint);font-size:11px}
+@media(max-width:920px){.hero-layout{grid-template-columns:1fr}.hero-note{max-width:600px}.columns,.video-layout{grid-template-columns:1fr}.player{position:static}.benefit-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.topbar{padding:11px 14px}.container{padding:25px 15px 55px}.module-grid,.benefit-grid,.two-small,.two-column-cards{grid-template-columns:1fr}.module-card{min-height:250px;padding:20px}.field-row{flex-direction:column;align-items:stretch}.field-row .btn{width:100%}.search{padding-left:11px}.search .btn{padding:9px 12px}.workspace-head{flex-direction:column}.route-label{display:none}.brand-text{font-size:11px;max-width:calc(100vw - 105px)}}
+</style>
+</head>
+<body>
+<header class="app-header">
+  <div class="topbar">
+    <a class="brand" href="#home" aria-label="AI-Powered Video Knowledge Intelligence Platform home" onclick="navigate('home');return false;">
+      <span class="brand-mark">✦</span>
+      <span class="brand-text">AI-Powered Video Knowledge Intelligence Platform</span>
+    </a>
+    <div class="top-actions">
+      <span class="route-label" id="routeLabel">LEARNING PLATFORM</span>
+      <button class="nav-btn" id="homeButton" type="button" hidden>⌂ Home</button>
+    </div>
+  </div>
+</header>
+
+<!-- HOME / LANDING PAGE -->
+<section class="page active" id="homePage">
+  <div class="container">
+    <div class="home-hero">
+      <div class="hero-layout">
+        <div>
+          <div class="eyebrow">AI-powered video and playlist learning</div>
+          <h1>Turn video content into <span class="gradient">lasting knowledge.</span></h1>
+          <p class="lead">The AI-Powered Video Knowledge Intelligence Platform helps learners go beyond simply watching educational videos. Understand difficult concepts, explore relevant knowledge, find explanations inside lectures, and check what you have learned — all in one learning space.</p>
+          <div class="stat-row">
+            <span class="stat"><b id="statLectures">—</b> indexed lectures</span>
+            <span class="stat"><b id="statHours">—</b> indexed hours</span>
+            <span class="stat"><b id="statChunks">—</b> searchable moments</span>
+          </div>
+        </div>
+        <aside class="hero-note">
+          <div class="note-icon">🎓</div>
+          <h3>Learn actively, not passively</h3>
+          <p>Convert long lectures into clear study notes, ask questions with evidence, explore ideas beyond the lesson, and measure your understanding through assessments.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>Choose your learning workspace</h2>
+      <p>Select a tool based on how you want to learn. Each option opens its own dedicated interface.</p>
+    </div>
+    <div class="module-grid">
+      <button class="module-card video" type="button" data-navigate="video" aria-label="Open Video Analysis">
+        <div class="module-top"><span class="module-icon">▶</span><span class="module-tag">Individual learning</span></div>
+        <h3>Video Analysis</h3>
+        <p>Bring any supported YouTube video into your learning workspace. Generate detailed English study notes from its spoken content, ask questions, research related topics, and test your understanding.</p>
+        <div class="module-points"><span>Transcript & summary</span><span>AI question answering</span><span>Online research</span><span>Knowledge assessment</span></div>
+        <span class="module-action">Open Video Analysis <span aria-hidden="true">→</span></span>
+      </button>
+      <button class="module-card playlist" type="button" data-navigate="playlist" aria-label="Open Playlist Analysis">
+        <div class="module-top"><span class="module-icon">▤</span><span class="module-tag">Playlist learning</span></div>
+        <h3>Playlist Analysis</h3>
+        <p>Search across the indexed educational lecture playlist, discover where a concept was taught, receive answers grounded in the lectures, and jump directly to relevant timestamps.</p>
+        <div class="module-points"><span>Playlist search</span><span>Timestamped moments</span><span>Grounded answers</span><span>Lecture playback</span></div>
+        <span class="module-action">Open Playlist Analysis <span aria-hidden="true">→</span></span>
+      </button>
+    </div>
+
+    <div class="section-head">
+      <h2>Designed around the learner</h2>
+      <p>Useful support before, during, and after watching educational content.</p>
+    </div>
+    <div class="benefit-grid">
+      <article class="benefit"><div class="icon">📝</div><h3>Understand complex lessons</h3><p>Turn lengthy explanations into structured notes and clear takeaways.</p></article>
+      <article class="benefit"><div class="icon">💬</div><h3>Ask questions with context</h3><p>Get answers grounded in the selected video or indexed playlist.</p></article>
+      <article class="benefit"><div class="icon">🧠</div><h3>Check your understanding</h3><p>Attempt quizzes, review explanations, and identify concepts to revise.</p></article>
+    </div>
+    <div class="home-footer-note">The platform keeps individual video learning separate from the existing playlist knowledge base. Playlist search continues to use its existing indexed lectures.</div>
+  </div>
+</section>
+
+<!-- VIDEO ANALYSIS WORKSPACE -->
+<section class="page" id="videoPage">
+  <div class="container">
+    <div class="workspace-head">
+      <div><div class="workspace-kicker">Video learning workspace</div><h1>Video <span class="gradient">Analysis</span></h1><p>Analyze an individual YouTube video, review its transcript-based study summary, ask questions in video-only or online-research mode, and assess your learning.</p></div>
+      <button class="nav-btn" type="button" data-navigate="home">← Back to home</button>
+    </div>
+
+    <div class="box">
+      <h3>1. Analyze an educational video</h3>
+      <p class="section-desc">Paste a public, supported YouTube URL. The transcript remains in the spoken language; the title and study summary are generated in English.</p>
+      <form id="videoAnalyzeForm">
+        <label class="field-label" for="videoUrl">YouTube video URL</label>
+        <div class="field-row">
+          <input class="field" id="videoUrl" type="url" required placeholder="https://www.youtube.com/watch?v=..." />
+          <select class="field" id="videoLanguage" aria-label="Spoken language" style="max-width:190px">
+            <option value="auto" selected>Auto-detect</option>
+            <option value="hi">Hindi</option>
+            <option value="en">English</option>
+          </select>
+          <button class="btn btn-primary" id="analyzeBtn" type="submit">Analyze video</button>
+        </div>
+        <div class="status" id="analyzeStatus">Public and accessible videos are supported. Private, restricted, deleted, or unavailable videos may not be processable.</div>
+      </form>
+    </div>
+
+    <div id="videoWorkspace" hidden>
+      <div class="video-layout">
+        <div>
+          <div class="box">
+            <div class="pill" id="transcriptionMethod">Transcript source</div>
+            <div class="pill" id="transcriptSize">Transcript size</div>
+            <h2 id="videoTitle" style="font-size:22px;line-height:1.3;margin:9px 0 12px"></h2>
+            <div class="subheading">Detailed English study summary</div>
+            <div class="content-block" id="videoSummary"></div>
+            <hr class="divider" />
+            <div class="two-small">
+              <div><div class="subheading">Action items</div><div class="content-block" id="actionItems"></div></div>
+              <div><div class="subheading">Key conclusions</div><div class="content-block" id="keyDecisions"></div></div>
+            </div>
+            <div class="subheading">Open questions</div>
+            <div class="content-block" id="openQuestions"></div>
+          </div>
+        </div>
+        <aside>
+          <div class="video-player" id="videoPlayer"><div class="player-placeholder">Your analyzed video will appear here.</div></div>
+          <p class="mini-note">Video playback is provided by YouTube. Availability depends on the video's embedding settings.</p>
+          <div class="box" style="margin-top:14px">
+            <h3>Analysis details</h3>
+            <div class="content-block" id="videoMeta">Once a video is analyzed, its processing details will appear here.</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="box">
+        <h3>2. Ask the video</h3>
+        <p class="section-desc">Choose between an answer strictly grounded in the video transcript and a separate research answer using relevant online sources about the video topic.</p>
+        <form id="videoAskForm">
+          <label class="field-label" for="questionMode">Answer mode</label>
+          <div class="field-row" style="margin-bottom:10px">
+            <select class="field" id="questionMode">
+              <option value="video">Video-grounded answer only</option>
+              <option value="research">Online research for this topic</option>
+            </select>
+          </div>
+          <label class="field-label" for="videoQuestion">Your question</label>
+          <div class="field-row"><input class="field" id="videoQuestion" required maxlength="1500" placeholder="Ask about a concept explained in the video..." /><button class="btn btn-primary" id="videoAskBtn" type="submit">Ask question</button></div>
+        </form>
+        <div class="status" id="questionStatus"></div>
+        <div id="videoAnswer" class="answer" hidden></div>
+        <div id="researchSources" class="sources"></div>
+      </div>
+
+      <div class="box">
+        <h3>3. Test your understanding</h3>
+        <p class="section-desc">Generate a quiz from the analyzed video's transcript. Correct answers remain hidden until you submit your attempt.</p>
+        <div class="field-row">
+          <select class="field" id="quizCount" aria-label="Number of questions"><option value="5">5 questions</option><option value="7">7 questions</option><option value="10">10 questions</option></select>
+          <select class="field" id="quizDifficulty" aria-label="Quiz difficulty"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select>
+          <button class="btn btn-primary" id="generateQuizBtn" type="button">Generate quiz</button>
+        </div>
+        <div class="status" id="quizStatus"></div>
+        <form id="quizForm" hidden><div id="quizQuestions"></div><button class="btn btn-primary" type="submit">Submit answers and see results</button></form>
+        <div id="assessmentResult" class="answer" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAYLIST ANALYSIS WORKSPACE -->
+<section class="page" id="playlistPage">
+  <div class="container">
+    <div class="workspace-head">
+      <div><div class="workspace-kicker">Indexed lecture workspace</div><h1>Playlist <span class="gradient">Analysis</span></h1><p>Search the existing educational playlist, find the exact lecture moments where a concept appears, and receive answers grounded in the indexed content.</p></div>
+      <button class="nav-btn" type="button" data-navigate="home">← Back to home</button>
+    </div>
+    <div class="columns">
+      <div>
+        <div class="box">
+          <h3>Search your lecture playlist</h3>
+          <p class="section-desc">Ask in English or Hinglish. Search finds relevant moments first; generated answers are grounded in the indexed lecture content.</p>
+          <form id="askForm"><div class="search"><input id="q" type="text" maxlength="500" autocomplete="off" placeholder="Where is memoization compared with tabulation?" /><button class="btn btn-primary" id="askBtn" type="submit">Search</button></div></form>
+          <div class="chips" id="examples"></div>
+          <div class="label">Relevant lecture moments</div>
+          <div id="results" class="empty">Enter a question to find relevant moments in the indexed playlist.</div>
+          <div id="explainWrap" hidden><button class="btn btn-secondary" id="explainBtn" type="button" style="margin-top:8px">Generate a grounded answer</button><div id="answer" hidden></div></div>
+        </div>
+      </div>
+      <div class="player">
+        <div class="player-frame" id="playerBox"><div class="player-placeholder">▶<br />Choose a timestamp to play the lecture from that exact moment.</div></div>
+        <div class="now" id="nowText">No lecture loaded</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>AI-Powered Video Knowledge Intelligence Platform · Learn from videos. Understand deeply. · Individual video analysis and playlist analysis use separate knowledge sources.</footer>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+let currentRoute = "home";
+let lastPlaylistQuery = "";
+let currentVideoSession = null;
+let currentVideoId = null;
+let currentQuizId = null;
+let currentQuiz = [];
+
+// ---------------------------------------------------------
+// CLIENT-SIDE PAGE NAVIGATION
+// Routes: #home, #video, #playlist
+// ---------------------------------------------------------
+function normalizeRoute(route) {
+  return ["home", "video", "playlist"].includes(route) ? route : "home";
+}
+function showRoute(route, updateHash = true) {
+  const next = normalizeRoute(route);
+  currentRoute = next;
+  $("homePage").classList.toggle("active", next === "home");
+  $("videoPage").classList.toggle("active", next === "video");
+  $("playlistPage").classList.toggle("active", next === "playlist");
+  $("homeButton").hidden = next === "home";
+  $("routeLabel").textContent = next === "home" ? "LEARNING PLATFORM" : next === "video" ? "VIDEO ANALYSIS" : "PLAYLIST ANALYSIS";
+  if (updateHash && location.hash !== `#${next}`) history.pushState({route: next}, "", `#${next}`);
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+function navigate(route) { showRoute(route, true); }
+
+document.querySelectorAll("[data-navigate]").forEach(button => {
+  button.addEventListener("click", () => navigate(button.dataset.navigate));
+});
+$("homeButton").addEventListener("click", () => navigate("home"));
+window.addEventListener("popstate", () => showRoute(location.hash.slice(1), false));
+window.addEventListener("hashchange", () => showRoute(location.hash.slice(1), false));
+showRoute(location.hash.slice(1) || "home", false);
+
+// ---------------------------------------------------------
+// LANDING PAGE: EXISTING PLAYLIST METRICS
+// ---------------------------------------------------------
+fetch("/meta").then(async response => {
+  if (!response.ok) throw new Error("Metadata unavailable");
+  return response.json();
+}).then(data => {
+  $("statLectures").textContent = data.lectures ?? "—";
+  $("statHours").textContent = data.hours ?? "—";
+}).catch(() => {});
+fetch("/stats").then(async response => {
+  if (!response.ok) throw new Error("Stats unavailable");
+  return response.json();
+}).then(data => {
+  $("statChunks").textContent = Number(data.chunks || 0).toLocaleString();
+}).catch(() => {});
+
+// ---------------------------------------------------------
+// PLAYLIST ANALYSIS - EXISTING ENDPOINTS UNCHANGED
+// ---------------------------------------------------------
+const EXAMPLES = [
+  "memoization aur tabulation ka difference",
+  "sliding window kab use kare",
+  "number of islands kaise solve kare",
+  "dijkstra kaise kaam karta hai",
+  "aggressive cows problem",
+  "recursion ka template"
+];
+EXAMPLES.forEach(example => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "chip";
+  button.textContent = example;
+  button.addEventListener("click", () => {
+    $("q").value = example;
+    $("askForm").requestSubmit();
+  });
+  $("examples").appendChild(button);
+});
+
+function formatTime(seconds) {
+  const value = Math.max(0, Math.floor(Number(seconds) || 0));
+  const hours = Math.floor(value / 3600);
+  const minutes = Math.floor((value % 3600) / 60);
+  const secs = value % 60;
+  return hours ? `${hours}:${String(minutes).padStart(2,"0")}:${String(secs).padStart(2,"0")}` : `${String(minutes).padStart(2,"0")}:${String(secs).padStart(2,"0")}`;
+}
+function jumpToLecture(videoId, seconds, title, selectedButton) {
+  if (!/^[A-Za-z0-9_-]{11}$/.test(String(videoId || ""))) return;
+  const start = Math.max(0, Math.floor(Number(seconds) || 0));
+  const frame = $("playerBox");
+  frame.replaceChildren();
+  const iframe = document.createElement("iframe");
+  iframe.title = "Lecture video player";
+  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  iframe.allowFullscreen = true;
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?start=${start}&autoplay=1&rel=0`;
+  frame.appendChild(iframe);
+  $("nowText").textContent = `${title || "Lecture"} — ${formatTime(start)}`;
+  document.querySelectorAll(".result.active").forEach(node => node.classList.remove("active"));
+  if (selectedButton) selectedButton.classList.add("active");
+  if (window.innerWidth <= 900) $("playerBox").scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+$("askForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  const question = $("q").value.trim();
+  if (!question) return;
+  lastPlaylistQuery = question;
+  $("askBtn").disabled = true;
+  $("askBtn").textContent = "Searching…";
+  $("explainWrap").hidden = true;
+  $("answer").hidden = true;
+  $("results").className = "empty";
+  $("results").textContent = "Searching the indexed playlist…";
+  try {
+    const response = await fetch("/search", {
+      method: "POST", headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({question})
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.detail || `Search failed (${response.status})`);
+    renderPlaylistResults(data);
+  } catch (error) {
+    $("results").className = "empty";
+    $("results").textContent = error.message || String(error);
+  } finally {
+    $("askBtn").disabled = false;
+    $("askBtn").textContent = "Search";
+  }
+});
+
+function renderPlaylistResults(data) {
+  const results = data.results || [];
+  const root = $("results");
+  root.className = "";
+  root.replaceChildren();
+  if (!results.length) {
+    root.className = "empty";
+    root.textContent = "No matching moments were found in the indexed playlist.";
+    return;
+  }
+  if (data.confident === false) {
+    const note = document.createElement("div");
+    note.className = "notice";
+    note.textContent = "No strong match was found. These are the closest moments, but the topic may not be covered directly.";
+    root.appendChild(note);
+  }
+  results.forEach((result, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "result";
+    const number = document.createElement("span"); number.className = "number"; number.textContent = String(index + 1);
+    const title = document.createElement("span"); title.className = "title"; title.textContent = result.title || "Lecture moment";
+    const time = document.createElement("span"); time.className = "at"; time.textContent = result.timestamp || formatTime(result.start_sec);
+    const preview = document.createElement("span"); preview.className = "preview"; preview.textContent = result.preview || "";
+    button.append(number, title, time, preview);
+    button.addEventListener("click", () => jumpToLecture(result.video_id, result.start_sec, result.title, button));
+    root.appendChild(button);
+  });
+  if (results[0]) jumpToLecture(results[0].video_id, results[0].start_sec, results[0].title, root.querySelector(".result"));
+  $("explainWrap").hidden = false;
+  $("explainBtn").hidden = false;
+  $("explainBtn").disabled = false;
+  $("explainBtn").textContent = "Generate a grounded answer";
+}
+
+$("explainBtn").addEventListener("click", async () => {
+  const button = $("explainBtn"), answer = $("answer");
+  button.disabled = true;
+  button.textContent = "Generating answer…";
+  answer.hidden = false;
+  answer.className = "answer";
+  answer.textContent = "Preparing an answer from the playlist sources…";
+  try {
+    const response = await fetch("/ask", {
+      method: "POST", headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({question: lastPlaylistQuery})
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.detail || `Answer failed (${response.status})`);
+    renderPlaylistAnswer(data);
+    button.hidden = true;
+  } catch (error) {
+    answer.className = "answer warn";
+    answer.textContent = error.message || String(error);
+    button.disabled = false;
+    button.textContent = "Try again";
+  }
+});
+
+function renderPlaylistAnswer(data) {
+  const root = $("answer");
+  root.className = "answer" + (data.grounded === false ? " warn" : "");
+  root.replaceChildren();
+  const answerText = String(data.answer || "No answer was returned.");
+  const citations = data.citations || [];
+  answerText.split(/(\[\d+\])/g).forEach(part => {
+    const match = part.match(/^\[(\d+)\]$/);
+    const citation = match ? citations[Number(match[1]) - 1] : null;
+    if (citation && citation.video_id) {
+      const button = document.createElement("button");
+      button.type = "button"; button.className = "chip"; button.textContent = part;
+      button.title = `${citation.title || "Source"} @ ${citation.timestamp || ""}`;
+      button.addEventListener("click", () => jumpToLecture(citation.video_id, citation.start_sec, citation.title, null));
+      root.appendChild(button);
+    } else {
+      root.appendChild(document.createTextNode(part));
+    }
+  });
+}
+
+// ---------------------------------------------------------
+// SHARED API HELPERS
+// ---------------------------------------------------------
+function setStatus(id, message, kind) {
+  const element = $(id);
+  element.textContent = message || "";
+  element.className = "status" + (kind ? ` ${kind}` : "");
+}
+async function postJSON(url, payload) {
+  const response = await fetch(url, {
+    method: "POST", headers: {"Content-Type":"application/json"},
+    body: JSON.stringify(payload)
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.detail || data.message || `Request failed (${response.status})`);
+  return data;
+}
+function getYouTubeId(value) {
+  try {
+    const url = new URL(value);
+    let id = "";
+    if (url.hostname === "youtu.be" || url.hostname.endsWith(".youtu.be")) id = url.pathname.split("/").filter(Boolean)[0] || "";
+    else if (url.hostname.includes("youtube.com")) {
+      if (url.pathname === "/watch") id = url.searchParams.get("v") || "";
+      else if (/^\/(shorts|embed|live)\//.test(url.pathname)) id = url.pathname.split("/")[2] || "";
+    }
+    return /^[A-Za-z0-9_-]{11}$/.test(id) ? id : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+// ---------------------------------------------------------
+// VIDEO ANALYSIS
+// ---------------------------------------------------------
+$("videoAnalyzeForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  const url = $("videoUrl").value.trim();
+  const requestedVideoId = getYouTubeId(url);
+  if (!requestedVideoId) {
+    setStatus("analyzeStatus", "Enter a valid YouTube watch, Shorts, live, embed, or youtu.be URL.", "error");
+    return;
+  }
+  $("analyzeBtn").disabled = true;
+  $("analyzeBtn").textContent = "Analyzing…";
+  setStatus("analyzeStatus", "Checking captions or processing audio and generating the study summary. This may take a little while.");
+  $("videoWorkspace").hidden = true;
+  currentVideoSession = null;
+  currentVideoId = requestedVideoId;
+  currentQuizId = null;
+  currentQuiz = [];
+  try {
+    const data = await postJSON("/video/analyze", {url, language: $("videoLanguage").value});
+    currentVideoSession = data.session_id;
+    currentVideoId = data.video_id || requestedVideoId;
+    $("videoTitle").textContent = data.title || "Video learning session";
+    $("videoSummary").textContent = data.summary || "No summary was returned.";
+    $("actionItems").textContent = data.action_items || "No action items returned.";
+    $("keyDecisions").textContent = data.key_decisions || "No key conclusions returned.";
+    $("openQuestions").textContent = data.open_questions || "No open questions returned.";
+    $("transcriptionMethod").textContent = `Transcript: ${data.transcription_method || "processed"}`;
+    $("transcriptSize").textContent = `${Number(data.transcript_characters || 0).toLocaleString()} characters`;
+    $("videoMeta").textContent = `Video ID: ${currentVideoId}\nSpoken language setting: ${$("videoLanguage").selectedOptions[0].text}\nTranscript characters: ${Number(data.transcript_characters || 0).toLocaleString()}\nTranscript source: ${data.transcription_method || "Not specified"}`;
+    const player = $("videoPlayer");
+    player.replaceChildren();
+    const iframe = document.createElement("iframe");
+    iframe.title = "Analyzed YouTube video";
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(currentVideoId)}`;
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    player.appendChild(iframe);
+    $("videoWorkspace").hidden = false;
+    $("videoAnswer").hidden = true;
+    $("researchSources").replaceChildren();
+    $("quizForm").hidden = true;
+    $("assessmentResult").hidden = true;
+    setStatus("analyzeStatus", data.message || "Video analyzed successfully. You can now ask questions and test your understanding.", "success");
+    $("videoWorkspace").scrollIntoView({behavior:"smooth",block:"start"});
+  } catch (error) {
+    setStatus("analyzeStatus", error.message || String(error), "error");
+  } finally {
+    $("analyzeBtn").disabled = false;
+    $("analyzeBtn").textContent = "Analyze video";
+  }
+});
+
+$("videoAskForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!currentVideoSession) {
+    setStatus("questionStatus", "Analyze a video before asking questions.", "error");
+    return;
+  }
+  const question = $("videoQuestion").value.trim();
+  if (!question) return;
+  const mode = $("questionMode").value;
+  const button = $("videoAskBtn");
+  button.disabled = true;
+  button.textContent = mode === "video" ? "Checking video…" : "Researching…";
+  const root = $("videoAnswer");
+  root.hidden = false;
+  root.className = "answer";
+  root.textContent = mode === "video" ? "Searching the selected video's transcript…" : "Searching relevant online sources and preparing an answer…";
+  $("researchSources").replaceChildren();
+  setStatus("questionStatus", mode === "video" ? "Answer mode: video transcript only." : "Answer mode: additional online research about the video topic.");
+  try {
+    if (mode === "video") {
+      const data = await postJSON("/video/ask", {session_id: currentVideoSession, question});
+      root.textContent = data.answer || "No answer returned.";
+      root.className = "answer";
+    } else {
+      const data = await postJSON("/video/research", {session_id: currentVideoSession, question, max_results: 5});
+      renderCitedResearch(data);
+    }
+  } catch (error) {
+    root.className = "answer warn";
+    root.textContent = error.message || String(error);
+  } finally {
+    button.disabled = false;
+    button.textContent = "Ask question";
+  }
+});
+
+function renderCitedResearch(data) {
+  const answer = $("videoAnswer");
+  answer.className = "answer" + (data.grounded ? "" : " warn");
+  answer.replaceChildren();
+  const sources = data.sources || [];
+  String(data.answer || "No research answer returned.").split(/(\[\d+\])/g).forEach(part => {
+    const match = part.match(/^\[(\d+)\]$/);
+    const source = match ? sources[Number(match[1]) - 1] : null;
+    if (source && source.url) {
+      const link = document.createElement("a");
+      link.href = source.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+      link.textContent = part; link.style.color = "#b6aaff"; link.style.fontWeight = "800"; link.title = source.title || "Research source";
+      answer.appendChild(link);
+    } else {
+      answer.appendChild(document.createTextNode(part));
+    }
+  });
+  const sourceRoot = $("researchSources");
+  sourceRoot.replaceChildren();
+  if (sources.length) {
+    const heading = document.createElement("div"); heading.className = "label"; heading.textContent = "Online sources"; sourceRoot.appendChild(heading);
+    sources.forEach((source, index) => {
+      if (!source.url) return;
+      const link = document.createElement("a"); link.className = "source-link"; link.href = source.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+      const title = document.createElement("strong"); title.textContent = `[${index + 1}] ${source.title || "Research source"}`;
+      const snippet = document.createElement("small"); snippet.textContent = source.snippet || source.url;
+      link.append(title, snippet); sourceRoot.appendChild(link);
+    });
+  }
+}
+
+// ---------------------------------------------------------
+// QUIZ AND ASSESSMENT
+// ---------------------------------------------------------
+$("generateQuizBtn").addEventListener("click", async () => {
+  if (!currentVideoSession) {
+    setStatus("quizStatus", "Analyze a video before generating a quiz.", "error");
+    return;
+  }
+  const button = $("generateQuizBtn");
+  button.disabled = true;
+  button.textContent = "Generating…";
+  setStatus("quizStatus", "Creating questions from the video transcript…");
+  $("quizForm").hidden = true;
+  $("assessmentResult").hidden = true;
+  try {
+    const data = await postJSON("/video/quiz", {
+      session_id: currentVideoSession,
+      num_questions: Number($("quizCount").value),
+      difficulty: $("quizDifficulty").value
+    });
+    currentQuizId = data.quiz_id;
+    currentQuiz = data.questions || [];
+    renderQuiz(currentQuiz);
+    setStatus("quizStatus", `${currentQuiz.length} questions generated. Select one answer for each question.`, "success");
+    $("quizForm").hidden = false;
+  } catch (error) {
+    setStatus("quizStatus", error.message || String(error), "error");
+  } finally {
+    button.disabled = false;
+    button.textContent = "Generate quiz";
+  }
+});
+
+function renderQuiz(questions) {
+  const root = $("quizQuestions");
+  root.replaceChildren();
+  questions.forEach((question, index) => {
+    const card = document.createElement("div"); card.className = "quiz-question";
+    const heading = document.createElement("h4"); heading.textContent = `${index + 1}. ${question.question}`; card.appendChild(heading);
+    (question.options || []).forEach((option, optionIndex) => {
+      const label = document.createElement("label"); label.className = "option";
+      const radio = document.createElement("input"); radio.type = "radio"; radio.name = question.id; radio.value = option; radio.required = optionIndex === 0;
+      const text = document.createElement("span"); text.textContent = option;
+      label.append(radio, text); card.appendChild(label);
+    });
+    root.appendChild(card);
+  });
+}
+
+$("quizForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!currentVideoSession || !currentQuizId) return;
+  const answers = {};
+  currentQuiz.forEach(question => {
+    const selected = document.querySelector(`input[name="${CSS.escape(question.id)}"]:checked`);
+    if (selected) answers[question.id] = selected.value;
+  });
+  if (Object.keys(answers).length !== currentQuiz.length) {
+    setStatus("quizStatus", "Please answer every question before submitting.", "error");
+    return;
+  }
+  const submit = $("quizForm").querySelector("button[type=submit]");
+  submit.disabled = true;
+  submit.textContent = "Evaluating…";
+  try {
+    const result = await postJSON("/video/assess", {session_id: currentVideoSession, quiz_id: currentQuizId, answers});
+    renderAssessment(result);
+  } catch (error) {
+    const root = $("assessmentResult"); root.hidden = false; root.className = "answer warn"; root.textContent = error.message || String(error);
+  } finally {
+    submit.disabled = false;
+    submit.textContent = "Submit answers and see results";
+  }
+});
+
+function renderAssessment(result) {
+  const root = $("assessmentResult");
+  root.hidden = false; root.className = "answer"; root.replaceChildren();
+  const score = document.createElement("div"); score.className = "score"; score.textContent = `${Number(result.score || 0)}%`;
+  const summary = document.createElement("p"); summary.textContent = `${result.correct ?? 0} out of ${result.total ?? 0} correct. ${result.message || "Review the explanations below."}`;
+  root.append(score, summary);
+  const strong = document.createElement("p"); strong.textContent = `Strong concepts: ${(result.strong_concepts || []).join(", ") || "Keep practising"}`;
+  const weak = document.createElement("p"); weak.textContent = `Needs revision: ${(result.needs_revision || []).join(", ") || "None identified"}`;
+  root.append(strong, weak);
+  (result.results || []).forEach((item, index) => {
+    const detail = document.createElement("div"); detail.className = "quiz-question";
+    const title = document.createElement("strong"); title.textContent = `${index + 1}. ${item.is_correct ? "Correct" : "Incorrect"} — ${item.question}`;
+    const response = document.createElement("p"); response.textContent = `Your answer: ${item.selected_answer || "Not answered"}`;
+    const correct = document.createElement("p"); correct.textContent = `Correct answer: ${item.correct_answer}`;
+    const explanation = document.createElement("p"); explanation.textContent = item.explanation || "";
+    detail.append(title, response, correct, explanation); root.appendChild(detail);
+  });
+}
+</script>
+</body>
+</html>
