@@ -37,11 +37,6 @@ downloades/
 backup_dashboard/
 *.log
 
-# Local playlist data/index. Keep on the development machine; do not commit
-# until data rights, contents, and reproducibility have been reviewed.
-/index/
-/transcripts/
-
 # Media/temp files
 *.wav
 *.mp3
